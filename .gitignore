@@ -1,0 +1,20 @@
+@"
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.idea/
+.vscode/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+vectors.db
+retrieval_benchmark.db
+ivf_index_10k.json
+ivf_index.bin
+ivf_index.json
+"@ | Out-File -Encoding utf8 .gitignore
